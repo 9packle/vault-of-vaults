@@ -1,0 +1,1 @@
+Amines have a lone pair on the nitrogen which can accept a proton. They can be made by reacting haloalkanes with ethanol and ammonia, while aromatic amines are made when reducing an $-\textup{NO}_2$ group with
