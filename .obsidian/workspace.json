@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Random variables.md",
+                "file": "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Uniform distribution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Random variables"
+              "title": "Uniform distribution"
             }
           }
         ],
@@ -218,14 +218,14 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous distributions.md",
+    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Discrete distributions.md",
+    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Probability distributions.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Random variables.md",
+    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous distributions.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous uniform.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Normal distribution.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Exponential distribution.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Discrete distributions.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Probability distributions.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Binomial distribution.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Geometric distribution.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Poisson distribution.md",
