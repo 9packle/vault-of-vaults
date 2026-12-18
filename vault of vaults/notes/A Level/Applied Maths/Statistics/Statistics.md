@@ -1,3 +1,3 @@
-[[Distributions]]
+[[Probability distributions]]
 
 [[Hypothesis testing]]
