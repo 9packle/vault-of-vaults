@@ -1,4 +1,15 @@
 This is denoted by $r$ and given by
 $$
-r = S_{xy}
+r = \frac{S_{xy}}{\sqrt{S_{xx}S_{xy}}} = \frac{\sum(x_i - \bar{x})(y_i - \bar{y})}{\sqrt \sum(x_i - \bar{x})^2 \sum(y_i - \bar{y})^2}
+$$
+This provides a standardised measure of correlation, and its value lies between $-1$ and $1$. $-1$ represents perfect negative correlation, and $1$ represents perfect positive correlation.
+
+When using the correlation coefficient as a test statistic, the population correlation coefficient is used, denoted by $\rho$. ($r$ cannot be written in hypothesis testing)
+
+For hypothesis testing:
+$$
+H_0: \rho = 0
+$$
+$$
+H_1: \rho < / > / \neq 0
 $$
