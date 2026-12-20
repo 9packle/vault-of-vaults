@@ -15,4 +15,4 @@ The test is carried out by comparing $r_s$ with the table values for critical va
 
 The rank correlation should be used when the data isn't linear or when the data isn't bivariate normal, or when there are extreme outliers, as these would disturb the assumptions made by PMCC. (or simply when the data is already given as ranks instead of normal data points)
 
-[[Pearson's product moment correlation coefficient]]]
+[[Pearson's product moment correlation coefficient]]
