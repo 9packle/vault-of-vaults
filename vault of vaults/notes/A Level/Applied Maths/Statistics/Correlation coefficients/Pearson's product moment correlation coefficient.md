@@ -13,3 +13,4 @@ $$
 $$
 H_1: \rho < / > / \neq 0
 $$
+Linear coding would not change the PMCC.
