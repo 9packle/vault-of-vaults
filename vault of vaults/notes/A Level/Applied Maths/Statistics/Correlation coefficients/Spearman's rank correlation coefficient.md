@@ -12,3 +12,7 @@ $$
 depending if the test is one- or two-tailed.
 
 The test is carried out by comparing $r_s$ with the table values for critical value to test for correlation
+
+The rank correlation should be used when the data isn't linear or when the data isn't bivariate normal, or when there are extreme outliers, as these would disturb the assumptions made by PMCC.
+
+[[Pearson's product moment correlation coefficient]]]
