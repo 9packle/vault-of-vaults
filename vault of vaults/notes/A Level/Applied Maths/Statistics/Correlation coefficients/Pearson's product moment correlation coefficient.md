@@ -14,3 +14,5 @@ $$
 H_1: \rho < / > / \neq 0
 $$
 Linear coding would not change the PMCC.
+
+The assumptions made when using the PMCC is that each data point is paired and that the data is bivariate normal. It is also sensitive to outliers, which can affect the calculation of the PMCC. (also a given that the data is taken randomly from a population)
