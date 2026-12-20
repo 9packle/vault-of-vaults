@@ -11,4 +11,4 @@ H_0: \textup{there is a positive / negative association between variables}
 $$
 depending if the test is one- or two-tailed.
 
-The test is carried out by comparing $r_s$ with the table values for critical value
+The test is carried out by comparing $r_s$ with the table values for critical value to test for correlation
