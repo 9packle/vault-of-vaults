@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Pearson's product moment correlation coefficient.md",
+                "file": "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests/Chi-squared test.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pearson's product moment correlation coefficient"
+              "title": "Chi-squared test"
             }
           }
         ],
@@ -200,7 +200,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -216,14 +217,14 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "3177ce8b75198e79",
+  "active": "d23d49540501e7c5",
   "lastOpenFiles": [
+    "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests/Goodness-of-fit test.md",
+    "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Pearson's product moment correlation coefficient.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Correlation coefficients.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests/Chi-squared test.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests/Goodness-of-fit test.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Spearman's rank correlation coefficient.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Pearson's product moment correlation coefficient.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Normal distribution testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Hypothesis testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Geometric distribution.md",

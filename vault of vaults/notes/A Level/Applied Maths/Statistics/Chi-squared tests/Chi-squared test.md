@@ -14,4 +14,7 @@ $$
 $$
 This is because the $\chi^2$ distribution is continuous while the observed and expected frequencies are discrete.
 
+
+However, if $E < 5$, this frequency must be merged together with another group since this would no longer be accurately modelled by the $\chi^2$ distribution.
+
 [[Goodness-of-fit test]]
