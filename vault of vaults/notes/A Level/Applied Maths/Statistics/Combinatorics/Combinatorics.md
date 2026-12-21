@@ -6,3 +6,7 @@ where $a$ is the number of repeated objects. This can also be extended to many r
 $$
 \frac{x!}{a!b!c!\cdots}
 $$
+The first case can be written as
+$$
+
+$$
