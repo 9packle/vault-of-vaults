@@ -8,5 +8,10 @@ $$
 $$
 The first case can be written as
 $$
-
+P(x,a)
 $$
+and the second as
+$$
+C(x,a)
+$$
+
