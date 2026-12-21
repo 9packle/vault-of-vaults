@@ -14,4 +14,4 @@ The pdf for the distribution $\mathcal{N}(0,\, 1)$ is therefore
 $$
 \phi(z) = \frac{1}{\sqrt{2\pi}}e^{-\frac{z^2}{2}}
 $$
- x
+ 
