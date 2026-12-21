@@ -3,3 +3,4 @@ $$
 X \sim U(a,b)
 $$
 where $[a,b]$ is the range of values that $X$ can take.
+
