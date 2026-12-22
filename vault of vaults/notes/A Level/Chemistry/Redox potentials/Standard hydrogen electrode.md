@@ -1,1 +1,1 @@
-The value of the electrode's potential cannot be measured
+The value of the electrode's potential cannot be measured as an absolute value
