@@ -1,0 +1,1 @@
+Redox potentials refer to the cell potentials of half cells compared to the standard hydrogen electrode.
