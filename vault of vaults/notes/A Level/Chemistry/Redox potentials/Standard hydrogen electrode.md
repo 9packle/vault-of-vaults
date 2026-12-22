@@ -1,1 +1,2 @@
-The value of the electrode's potential cannot be measured as an absolute value, so we define the
+The value of the electrode's potential cannot be measured as an absolute value, so we define the other potentials in comparison to the hydrogen electrode at standard conditions, which looks like this:
+![[Pasted image 20261222230437.png]]
