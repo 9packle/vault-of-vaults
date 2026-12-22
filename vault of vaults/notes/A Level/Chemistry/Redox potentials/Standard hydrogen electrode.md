@@ -1,0 +1,1 @@
+The value of the electrode's potential cannot be measured
