@@ -15,7 +15,10 @@
               "state": {
                 "file": "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Binomial distribution.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Binomial distribution"
@@ -27,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Chemistry/Redox potentials/Half equations.md",
+                "file": "vault of vaults/notes/A Level/Chemistry/Redox potentials/Redox potentials.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Half equations"
+              "title": "Redox potentials"
             }
           }
         ],
@@ -222,13 +225,14 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
-    "vault of vaults/images from notes/Pasted image 20261223184449.png",
+    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Binomial distribution.md",
+    "vault of vaults/notes/A Level/Chemistry/Redox potentials/Redox potentials.md",
     "vault of vaults/notes/A Level/Chemistry/Redox potentials/Standard hydrogen electrode.md",
     "vault of vaults/notes/A Level/Chemistry/Redox potentials/Half equations.md",
+    "vault of vaults/images from notes/Pasted image 20261223184449.png",
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carboxylic acids, acid chlorides and acid anhydrides/Carboxylic acids, acid chlorides and acid anhydrides.md",
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carbonyl reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/IR spectroscopy/Interpreting IR spectra.md",
-    "vault of vaults/notes/A Level/Chemistry/Redox potentials/Redox potentials.md",
     "vault of vaults/images from notes/Pasted image 20261222230437.png",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Substitution of alcohols/Making an alkyl iodide.md",
     "vault of vaults/notes/A Level/Chemistry/Redox potentials",
