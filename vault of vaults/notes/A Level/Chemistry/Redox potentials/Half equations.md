@@ -1,0 +1,1 @@
+Half equations are used to describe what happens at each electrode. An example
