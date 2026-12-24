@@ -1,3 +1,4 @@
+no
 In the mass spectrometer the molecules being tested are first vapourised, ionised, then accelerated and subjected to a magnetic field as they pass round a bend, causing fragments to move by varying amounts as they hit the detector around the bend - lighter fragments are bent more while heavier ones are bent less.
 
 Only certain fragments make it to the detector for a certain strength of magnetic field:
