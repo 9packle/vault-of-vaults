@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts alkylation.md",
+                "file": "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Phenol reactions/Nitration of phenol.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Friedel-Crafts alkylation"
+              "title": "Nitration of phenol"
             }
           }
         ],
@@ -225,8 +225,10 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
-    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Nitration of benzene.md",
+    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts alkylation.md",
+    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts acylation.md",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Electrophilic substitution.md",
+    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Nitration of benzene.md",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Aromatic reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carboxylic acids, acid chlorides and acid anhydrides/Carboxylic acids, acid chlorides and acid anhydrides.md",
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carbonyl reactions.md",
@@ -246,14 +248,12 @@
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Esterification/Esterification.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Secondary alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Oxidation of alcohols.md",
-    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts acylation.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Tertiary alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Alcohol reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Amines, amides and nitriles/Amines.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous distributions.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Binomial distribution testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Hypothesis testing.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Normal distribution testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients",
