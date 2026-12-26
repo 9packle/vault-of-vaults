@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Phenol reactions/Nitration of phenol.md",
+                "file": "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography/Untitled.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Nitration of phenol"
+              "title": "Untitled"
             }
           }
         ],
@@ -225,6 +225,9 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
+    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Phenol reactions/Nitration of phenol.md",
+    "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography/Untitled.md",
+    "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts alkylation.md",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts acylation.md",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Electrophilic substitution.md",
@@ -252,8 +255,6 @@
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Alcohol reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Amines, amides and nitriles/Amines.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous distributions.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Binomial distribution testing.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Hypothesis testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients",
@@ -262,7 +263,6 @@
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions",
     "vault of vaults/interview stuff/stinky ai interview.pdf",
     "vault of vaults/interview stuff/剑桥面试备考题选择.pdf",
-    "vault of vaults/loose work/Untitled",
     "Screenshot 2026-11-01 at 11.06.40.png"
   ]
 }
