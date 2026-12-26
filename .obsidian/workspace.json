@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carboxylic acids, acid chlorides and acid anhydrides/Carboxylic acids, acid chlorides and acid anhydrides.md",
+                "file": "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Nitration of benzene.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Carboxylic acids, acid chlorides and acid anhydrides"
+              "title": "Nitration of benzene"
             }
           }
         ],
@@ -225,6 +225,9 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
+    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Electrophilic substitution.md",
+    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Aromatic reactions.md",
+    "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carboxylic acids, acid chlorides and acid anhydrides/Carboxylic acids, acid chlorides and acid anhydrides.md",
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carbonyl reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Mass spectrometry.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Interpreting mass spectra.md",
@@ -235,7 +238,6 @@
     "vault of vaults/notes/A Level/Chemistry/Redox potentials/Standard hydrogen electrode.md",
     "vault of vaults/notes/A Level/Chemistry/Redox potentials/Half equations.md",
     "vault of vaults/images from notes/Pasted image 20261223184449.png",
-    "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carboxylic acids, acid chlorides and acid anhydrides/Carboxylic acids, acid chlorides and acid anhydrides.md",
     "vault of vaults/images from notes/Pasted image 20261222230437.png",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Substitution of alcohols/Making an alkyl iodide.md",
     "vault of vaults/notes/A Level/Chemistry/Redox potentials",
@@ -244,7 +246,6 @@
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Secondary alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Oxidation of alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Friedel-Crafts acylation.md",
-    "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Electrophilic substitution/Electrophilic substitution.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Tertiary alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Alcohol reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Amines, amides and nitriles/Amines.md",
@@ -253,7 +254,6 @@
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Hypothesis testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Normal distribution testing.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous uniform.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Spearman's rank correlation coefficient.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients",
