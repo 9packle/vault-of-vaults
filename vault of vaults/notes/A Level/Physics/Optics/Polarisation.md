@@ -1,1 +1,1 @@
-Polarisation is a phenomenon that can be observed with transverse waves. Polarisation is when
+Polarisation is a phenomenon that can be observed with transverse waves. Polarisation is done when light passes through a filter, and only waves oscillating a a specific plane can pass through
