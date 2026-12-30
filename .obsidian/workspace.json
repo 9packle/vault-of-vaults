@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Physics/Electricity/Drift velocity.md",
+                "file": "vault of vaults/notes/A Level/Physics/Electricity/EMF and internal resistance.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Drift velocity"
+              "title": "EMF and internal resistance"
             }
           }
         ],
@@ -225,6 +225,8 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
+    "vault of vaults/notes/A Level/Physics/Electricity/Electricity.md",
+    "vault of vaults/notes/A Level/Physics/Electricity/Drift velocity.md",
     "vault of vaults/notes/A Level/Physics/Electricity/Capacitance.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Interpreting mass spectra.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography/Thin layer chromatography.md",
@@ -253,8 +255,6 @@
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Secondary alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Oxidation of alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Tertiary alcohols.md",
-    "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Alcohol reactions.md",
-    "vault of vaults/notes/A Level/Chemistry/Amines, amides and nitriles/Amines.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients",
