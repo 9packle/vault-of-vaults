@@ -1,1 +1,1 @@
-Light is polarised when
+Polarisation is a phenomenon that can be observed with transverse waves. Polarisation is when
