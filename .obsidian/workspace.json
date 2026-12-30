@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Interpreting mass spectra.md",
+                "file": "vault of vaults/notes/A Level/Physics/Electricity/Drift velocity.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Interpreting mass spectra"
+              "title": "Drift velocity"
             }
           }
         ],
@@ -225,6 +225,8 @@
   },
   "active": "d23d49540501e7c5",
   "lastOpenFiles": [
+    "vault of vaults/notes/A Level/Physics/Electricity/Capacitance.md",
+    "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Interpreting mass spectra.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography/Thin layer chromatography.md",
     "vault of vaults/notes/A Level/Chemistry/Aromatic reactions/Phenol reactions/Nitration of phenol.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography",
@@ -236,7 +238,6 @@
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carboxylic acids, acid chlorides and acid anhydrides/Carboxylic acids, acid chlorides and acid anhydrides.md",
     "vault of vaults/notes/A Level/Chemistry/Carbonyl reactions/Carbonyl reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Mass spectrometry.md",
-    "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Mass spectrometry/Interpreting mass spectra.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/IR spectroscopy/IR spectroscopy.md",
     "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/IR spectroscopy/Interpreting IR spectra.md",
     "vault of vaults/notes/A Level/Chemistry/Redox potentials/Redox potentials.md",
@@ -254,7 +255,6 @@
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Oxidation of alcohols/Tertiary alcohols.md",
     "vault of vaults/notes/A Level/Chemistry/Alcohol reactions/Alcohol reactions.md",
     "vault of vaults/notes/A Level/Chemistry/Amines, amides and nitriles/Amines.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Continuous distributions/Continuous distributions.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients",
