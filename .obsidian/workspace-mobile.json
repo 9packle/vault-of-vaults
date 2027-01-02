@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault of vaults/ps stuff/draft 7.1 slop.md",
+                "file": "vault of vaults/notes/A Level/Applied Maths/Statistics/Chi-squared tests/Chi-squared test.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "draft 7.1 slop"
+              "title": "Chi-squared test"
             }
           }
         ]
@@ -185,6 +188,20 @@
   },
   "active": "a77d28a378ae836e",
   "lastOpenFiles": [
+    "/vault of vaults/notes/A Level/Physics/Optics/Polarisation.md",
+    "/vault of vaults/notes/A Level/Physics/Optics",
+    "vault of vaults/notes/A Level/Physics/Optics",
+    "/vault of vaults/notes/A Level/Physics",
+    "/vault of vaults/notes/A Level",
+    "/vault of vaults/notes",
+    "/vault of vaults",
+    "vault of vaults/ps stuff/draft 7.1 slop.md",
+    "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography/Thin layer chromatography.md",
+    "vault of vaults/images from notes/Pasted image 20261223184449.png",
+    "vault of vaults/notes/A Level/Chemistry/Redox potentials/Half equations.md",
+    "vault of vaults/notes/A Level/Chemistry/Redox potentials/Redox potentials.md",
+    "vault of vaults/notes/A Level/Chemistry/Redox potentials/Standard hydrogen electrode.md",
+    "vault of vaults/notes/A Level/Chemistry/Redox potentials",
     "/vault of vaults/notes/A Level/Chemistry/Redox potentials/Standard hydrogen electrode.md",
     "/vault of vaults/notes/A Level/Chemistry/Redox potentials/Redox potentials.md",
     "/vault of vaults/notes/A Level/Chemistry/Redox potentials/Half equations.md",
@@ -197,13 +214,6 @@
     "vault of vaults/images from notes/Pasted image 20261222230437.png",
     "/vault of vaults/images from notes",
     "/vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography/Thin layer chromatography.md",
-    "/vault of vaults/notes/A Level/Chemistry/Redox potentials",
-    "/vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography",
-    "vault of vaults/notes/A Level/Chemistry/Instrumental analysis/Thin layer chromatography",
-    "/vault of vaults/notes/A Level/Chemistry/Instrumental analysis",
-    "/vault of vaults/notes/A Level/Chemistry",
-    "/vault of vaults/notes/A Level",
-    "/vault of vaults/notes",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics/Combinatorics.md",
     "/vault of vaults/notes/A Level/Applied Maths/Statistics/Combinatorics/Combinatorics.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Correlation coefficients/Spearman's rank correlation coefficient.md",
@@ -218,18 +228,11 @@
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Binomial distribution.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Discrete distributions.md",
     "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Geometric distribution.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Uniform distribution.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Discrete distributions/Poisson distribution.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Hypothesis testing.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Normal distribution testing.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Hypothesis testing/Binomial distribution testing.md",
-    "vault of vaults/notes/A Level/Applied Maths/Statistics/Random variables/Probability distributions/Probability distributions.md",
     "vault of vaults/images from notes/IMG_0297.PNG",
     "vault of vaults/images from notes/IMG_0293.png",
     "vault of vaults/images from notes/IMG_0290.PNG",
     "vault of vaults/images from notes/image 7.png",
     "vault of vaults/images from notes/IMG_0288.JPG",
-    "vault of vaults/images from notes/Screenshot 2026-05-25 122800.png",
-    "vault of vaults/images from notes/Screenshot 2026-05-25 122553.png"
+    "vault of vaults/images from notes/Screenshot 2026-05-25 122800.png"
   ]
 }
